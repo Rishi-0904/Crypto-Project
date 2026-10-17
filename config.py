@@ -1,0 +1,17 @@
+
+HOST = "127.0.0.1"
+PORT = 5000
+
+STUDENT_NAME = "Rishi Raj Jaiswal"
+ROLL_NO = 86
+
+# Roll 86 -> 86 % 3 = 2 -> Simplified IDEA
+# Roll 86 -> 86 % 2 = 0 -> RSA
+SYMMETRIC_ALGORITHM = "Simplified IDEA"
+ASYMMETRIC_ALGORITHM = "RSA"
+HASH_ALGORITHM = "Whirlpool"
+
+RSA_BITS = 384
+RSA_E = 65537
+
+DEFAULT_SECRET_KEY_HEX = "DC6F3F59"
